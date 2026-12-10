@@ -31,6 +31,12 @@
 
 [GitHub](https://github.com/DeadSno/agent-steward) · [npm](https://www.npmjs.com/package/agent-steward) · [MCP-настройка](https://github.com/DeadSno/agent-steward/blob/dev/docs/mcp-setup.md) · [Документация](https://github.com/DeadSno/agent-steward#readme)
 
+### 📚 [system-analysis-theory](https://github.com/DeadSno/system-analysis-theory)
+
+База знаний по системному анализу: 15 конспектов по темам (требования, BPMN/UML, ООП, БД и SQL, тестирование, архитектура, интеграции, метрики, Python) и Тема 0 — пайплайн проекта аналитика, SQL-конструкции, шаблоны запросов, вопросы для подготовки к тесту и техническому интервью.
+
+[GitHub](https://github.com/DeadSno/system-analysis-theory)
+
 ## Стек
 
 `Python` · `SQL` · `DuckDB` · `pandas` · `Streamlit` · `TypeScript` · `Node.js` · `HTML/CSS/JS` · `SQLite` · `GitHub Actions`
@@ -39,6 +45,7 @@
 
 - Развиваю `agent-steward`: MCP-сервер, кросс-платформенный шедулер, мультирепозиторий-задачи и наблюдаемость.
 - Поддерживаю данные `brain-25-evidence` в актуальном состоянии: квартальный аудит PMID и обновление мета-анализов.
+- Веду базу знаний `system-analysis-theory`: конспекты по системному анализу, SQL, подготовка к собеседованиям.
 
 ## Связаться
 
